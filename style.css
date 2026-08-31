@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+}
+
+.ab1{
+    background-image: url(https://www.w3schools.com/w3images/avatar_hat.jpg);
+    background-repeat: no-repeat;
+    height: 45vh;
+    margin-left: 70px;
+    margin-top: 20px;
+    padding-left: 20px;
+    padding-top: 0px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+.container1{
+    display: flex;
+    margin-left: 70px;
+    padding-top: 20px;
+    
+}
+
+.container2{
+    background-color: white;
+    width: 490px;
+    color: #757575;
+    margin-left: 70px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: 1px solid #ddd;
+}
+
+.container3{
+    margin-left: 70px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ab2{
+    display: flex;
+    margin-left: 70px;
+    margin-top: 30px;
+}
+
+.ab100{
+    background-color: #009688;
+    color: black;
+    font-size: 15px;
+    padding-left: 180px;
+    width: 200px;
+}
+.ab200{
+    background-color: #009688;
+    color: black;
+    font-size: 15px;
+    padding-left: 160px;
+    width: 180px;
+}
+.ab300{
+    background-color: #009688;
+    color: black;
+    font-size: 15px;
+    padding-left: 140px;
+    width: 160px;
+}
+.ab400{
+    background-color: #009688;
+    color: black;
+    font-size: 15px;
+    padding-left: 120px;
+    width: 140px;
+}
+
+.ab22{
+    padding-top: 20px;
+}
+
+.ab3{
+    margin-left: 70px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.ab500{
+    background-color: #009688;
+    color: #009688;
+    font-size: 15px;
+    padding-left: 180px;
+    width: 200px;
+}
+.ab600{
+    background-color: #009688;
+    color: #009688;
+    font-size: 15px;
+    padding-left: 140px;
+    width: 70px;
+}
+.ab700{
+    background-color: #009688;
+    color: #009688;
+    font-size: 15px;
+    padding-left: 100px;
+    width: 10px;
+}
+
+.ab4{
+    display: flex;
+    margin-left: 70px;
+    margin-top: 30px;
+}
+
+.ab25{
+    padding-top: 15px;
+}
+
+.container4{
+    display: flex;
+    color: gray;
+    margin-top: 20px;
+    padding-top: 25px;
+    padding-left: 30px;
+}
+
+.bigcontainer1{
+    display: flex;
+}
+
+.ab555{
+    background-color: white;
+    width: 860px;
+    margin-left: 20px;
+    margin-top: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: 1px solid #ddd;
+}
+
+.ab666{
+    margin-left: 30px;
+    color: gray;
+    margin-top: 30px;
+}
+
+.ab777{
+    width: 150px;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+.ab888{
+    margin-left: 30px;
+    margin-top: 20px;
+    color: gray;
+}
+
+.ab999{
+    background-color: white;
+    width: 860px;
+    margin-left: 20px;
+    margin-top: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: 1px solid #ddd;
+}
+
+.ab0{
+    display: flex;
+    color: gray;
+    margin-left: 20px;
+    padding-top: 20px;
+}
+
+.ab00{
+    color: gray;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+.ab001{
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.ab002{
+    margin-top: 10px;
+    margin-left: 20px;
+}
